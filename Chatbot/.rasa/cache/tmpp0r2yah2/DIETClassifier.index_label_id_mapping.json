@@ -1,0 +1,13 @@
+{
+  "0": "affirm",
+  "1": "ask_activity",
+  "2": "ask_for_support",
+  "3": "bot_challenge",
+  "4": "deny",
+  "5": "express_loneliness",
+  "6": "express_stress",
+  "7": "goodbye",
+  "8": "greet",
+  "9": "mood_great",
+  "10": "mood_unhappy"
+}

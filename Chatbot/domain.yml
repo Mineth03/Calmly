@@ -7,28 +7,38 @@ intents:
   - deny
   - mood_great
   - mood_unhappy
+  - express_stress
+  - express_loneliness
+  - ask_for_support
+  - ask_activity
   - bot_challenge
 
 responses:
   utter_greet:
-  - text: "Hey! How are you?"
-
-  utter_cheer_up:
-  - text: "Here is something to cheer you up:"
-    image: "https://i.imgur.com/nGF1K8f.jpg"
-
-  utter_did_that_help:
-  - text: "Did that help you?"
-
-  utter_happy:
-  - text: "Great, carry on!"
+    - text: "Hi there. I'm Calmly. How are you feeling right now?"
 
   utter_goodbye:
-  - text: "Bye"
+    - text: "Take care. I'm always here when you want to talk."
 
-  utter_iamabot:
-  - text: "I am a bot, powered by Rasa."
+  utter_ask_feeling:
+    - text: "Would you like to tell me a bit more about how you're feeling?"
 
-session_config:
-  session_expiration_time: 60
-  carry_over_slots_to_new_session: true
+  utter_empathetic_response:
+    - text: "I'm really sorry you're feeling that way. You're not alone."
+
+  utter_offer_support_options:
+    - text: "Would you like to try a calming activity like breathing, journaling, or a positive affirmation?"
+
+  utter_cheer_up:
+    - text: "That’s wonderful to hear! Keep holding on to the good moments."
+
+  utter_bot_challenge:
+    - text: "I am a support bot, but I’m here to talk and help in any way I can."
+
+  utter_thank_you:
+    - text: "You're welcome. I'm here for you."
+
+actions:
+  - action_guided_breathing
+  - action_affirmation
+  - action_journaling_prompt

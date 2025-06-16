@@ -1,30 +1,40 @@
 version: "3.1"
 
 stories:
-
-- story: happy path
+- story: user is sad
   steps:
-  - intent: greet
-  - action: utter_greet
-  - intent: mood_great
-  - action: utter_happy
+    - intent: mood_unhappy
+    - action: utter_empathetic_response
+    - action: utter_offer_support_options
 
-- story: sad path 1
+- story: user is stressed
   steps:
-  - intent: greet
-  - action: utter_greet
-  - intent: mood_unhappy
-  - action: utter_cheer_up
-  - action: utter_did_that_help
-  - intent: affirm
-  - action: utter_happy
+    - intent: express_stress
+    - action: utter_empathetic_response
+    - action: utter_offer_support_options
 
-- story: sad path 2
+- story: user is lonely
   steps:
-  - intent: greet
-  - action: utter_greet
-  - intent: mood_unhappy
-  - action: utter_cheer_up
-  - action: utter_did_that_help
-  - intent: deny
-  - action: utter_goodbye
+    - intent: express_loneliness
+    - action: utter_empathetic_response
+    - action: utter_offer_support_options
+
+- story: user asks for support
+  steps:
+    - intent: ask_for_support
+    - action: utter_offer_support_options
+
+- story: user wants breathing
+  steps:
+    - intent: ask_activity
+    - action: action_guided_breathing
+
+- story: user wants journaling
+  steps:
+    - intent: ask_activity
+    - action: action_journaling_prompt
+
+- story: user wants affirmation
+  steps:
+    - intent: ask_activity
+    - action: action_affirmation
