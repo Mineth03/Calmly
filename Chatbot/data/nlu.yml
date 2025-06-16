@@ -89,3 +89,33 @@ nlu:
     - are you a human?
     - am I talking to a bot?
     - am I talking to a human?
+
+- intent: express_stress
+  examples: |
+    - I feel overwhelmed
+    - everything is too much
+    - I'm under a lot of stress
+    - I can't handle this
+    - I'm stressed out
+
+- intent: express_loneliness
+  examples: |
+    - I'm feeling lonely
+    - I feel isolated
+    - I have no one to talk to
+    - I'm alone
+    - I wish someone cared
+
+- intent: ask_for_support
+  examples: |
+    - can you help me feel better?
+    - I need some emotional support
+    - I want to talk to someone
+    - I'm not okay
+
+- intent: ask_activity
+  examples: |
+    - can we do a breathing exercise?
+    - show me an affirmation
+    - give me a journaling prompt
+    - I want to do something calming
